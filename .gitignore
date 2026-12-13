@@ -1,0 +1,47 @@
+/target/
+/dist/
+*.exe
+*.dll
+*.pdb
+*.db
+*.db-*
+*.db-journal
+*.db-wal
+*.db-shm
+*.db*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite*
+*.redb
+*.onnx
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime state kept next to the executables
+booru.db
+booru.db-*
+remote.txt
+window_state.txt
+theme.txt
+img_thumbs/
+video_thumbs/
+audio_thumbs/
+themes/*.json
+
+# Android build output and signing material
+*.apk
+*.keystore
+android/build/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
